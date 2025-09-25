@@ -1,0 +1,17 @@
+usage: thermal_aware_3d_optimizer.py [-h] [--case CASE] [--out OUT]
+                                     [--no-hotspot] [--all-cases]
+                                     [--simulated-annealing]
+                                     [--iterations ITERATIONS]
+
+3D集成电路热感知芯粒布局优化器
+
+options:
+  -h, --help            show this help message and exit
+  --case CASE           测试用例目录路径
+  --out OUT             输出根目录路径
+  --no-hotspot          禁用HotSpot热仿真
+  --all-cases           运行所有10个测试用例
+  --simulated-annealing
+                        使用模拟退火算法进行深度优化
+  --iterations ITERATIONS
+                        模拟退火迭代次数
